@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portofolio - Barokatul Fauziah</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://unpkg.com/lucide-static/font/lucide.css" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <style>
+    .glow-hover:hover {
+      text-shadow: 0 0 8px #3b82f6, 0 0 16px #2563eb, 0 0 24px #1d4ed8;
+      animation: pulse 1.5s infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.15); }
+    }
+
+    /* Animasi garis glowing */
+    .animated-line {
+      height: 3px;
+      background: linear-gradient(90deg, transparent, #3b82f6, transparent);
+      background-size: 200% 100%;
+      animation: slide 3s linear infinite;
+      opacity: 0.7;
+    }
+    @keyframes slide {
+      0% { background-position: -200% 0; }
+      100% { background-position: 200% 0; }
+    }
+  </style>
+</head>
+<body class="bg-gradient-to-b from-white to-blue-50 text-gray-800">
+
+  <!-- Header -->
+  <header class="flex flex-col items-center py-14 px-6 text-center bg-gradient-to-r from-blue-100 to-blue-200 shadow-lg" data-aos="fade-down">
+    <h1 class="text-3xl font-bold">Barokatul Fauziah</h1>
+    <p class="text-blue-600 text-lg mt-1">Lulusan Baru - S1 Pendidikan IPA</p>
+    <p class="max-w-xl mt-4 text-gray-600">
+      Berbekal ilmu dari pendidikan S1 Pendidikan IPA, saya berusaha untuk ikut memajukan perusahaan yang Bapak/Ibu pimpin.
+    </p>
+
+    <!-- Sosial Media -->
+    <div class="flex justify-center gap-6 mt-6">
+      <a href="https://instagram.com/username" target="_blank" 
+         class="text-blue-500 hover:text-blue-700 text-2xl transition duration-300 glow-hover" data-aos="zoom-in">
+        <i class="lucide lucide-instagram"></i>
+      </a>
+      <a href="https://linkedin.com/in/username" target="_blank" 
+         class="text-blue-500 hover:text-blue-700 text-2xl transition duration-300 glow-hover" data-aos="zoom-in" data-aos-delay="200">
+        <i class="lucide lucide-linkedin"></i>
+      </a>
+    </div>
+  </header>
+
+  <!-- Garis Tipis Elegan dengan animasi -->
+  <div class="animated-line"></div>
+
+  <!-- Main Content -->
+  <main class="px-6 md:px-20 py-12 grid gap-10">
+    
+    <!-- Kontak & Pendidikan -->
+    <div class="grid md:grid-cols-2 gap-8">
+      <div class="p-6 rounded-2xl bg-white shadow-lg hover:shadow-2xl transition" data-aos="fade-up">
+        <h2 class="text-xl font-semibold mb-4 text-blue-700">Kontak</h2>
+        <ul class="space-y-3 text-gray-700">
+          <li class="flex items-center gap-3"><i class="lucide lucide-phone text-blue-500"></i> +62 858-8777-0928</li>
+          <li class="flex items-center gap-3"><i class="lucide lucide-mail text-blue-500"></i> fauziahikah8@gmail.com</li>
+          <li class="flex items-center gap-3"><i class="lucide lucide-globe text-blue-500"></i> btf.fau</li>
+        </ul>
+      </div>
+
+      <div class="p-6 rounded-2xl bg-white shadow-lg hover:shadow-2xl transition" data-aos="fade-up" data-aos-delay="200">
+        <h2 class="text-xl font-semibold mb-4 text-blue-700">Pendidikan</h2>
+        <ul class="space-y-3 text-gray-700">
+          <li><strong>2019 - 2021</strong> <br> MA Jamiyatul Qurro (IPA)</li>
+          <li><strong>2021 - 2025</strong> <br> STKIP Sinar Cendekia - S1 Pendidikan IPA</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Keahlian & Pengalaman -->
+    <div class="grid md:grid-cols-2 gap-8">
+      <div class="p-6 rounded-2xl bg-white shadow-lg hover:shadow-2xl transition" data-aos="fade-up">
+        <h2 class="text-xl font-semibold mb-4 text-blue-700">Keahlian</h2>
+        <ul class="space-y-3 text-gray-700">
+          <li class="flex items-center gap-2"><i class="lucide lucide-check-circle-2 text-blue-500"></i> Problem Solving</li>
+          <li class="flex items-center gap-2"><i class="lucide lucide-check-circle-2 text-blue-500"></i> Microsoft Excel</li>
+          <li class="flex items-center gap-2"><i class="lucide lucide-check-circle-2 text-blue-500"></i> Microsoft Word</li>
+          <li class="flex items-center gap-2"><i class="lucide lucide-check-circle-2 text-blue-500"></i> Komunikasi</li>
+        </ul>
+      </div>
+
+      <div class="p-6 rounded-2xl bg-white shadow-lg hover:shadow-2xl transition" data-aos="fade-up" data-aos-delay="200">
+        <h2 class="text-xl font-semibold mb-4 text-blue-700">Pengalaman</h2>
+        <ul class="space-y-3 text-gray-700">
+          <li><strong>2022 - 2023</strong> <br> Administrasi - Kantor Kecamatan Serpong</li>
+          <li><strong>2024 - 2025</strong> <br> Administrasi - Dinas Kesehatan Tangerang Selatan</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Hobi -->
+    <div class="p-6 rounded-2xl bg-white shadow-lg hover:shadow-2xl transition" data-aos="fade-up">
+      <h2 class="text-xl font-semibold mb-4 text-blue-700">Hobi</h2>
+      <div class="flex gap-6 text-gray-700 flex-wrap">
+        <div class="flex items-center gap-2"><i class="lucide lucide-book text-blue-500"></i> Membaca</div>
+        <div class="flex items-center gap-2"><i class="lucide lucide-plane text-blue-500"></i> Traveling</div>
+        <div class="flex items-center gap-2"><i class="lucide lucide-dumbbell text-blue-500"></i> Olahraga</div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="text-center py-6 text-gray-500 border-t bg-gradient-to-r from-blue-50 to-blue-100" data-aos="fade-up">
+    © 2025 Barokatul Fauziah. All Rights Reserved.
+  </footer>
+
+  <!-- AOS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>AOS.init();</script>
+</body>
+</html>
